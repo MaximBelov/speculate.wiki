@@ -1,1 +1,1 @@
-Welcome to the speculate wiki!
+https://github.com/bbc/speculate/wiki/Packaging-a-Node.js-project-as-an-RPM-for-CentOS-7
